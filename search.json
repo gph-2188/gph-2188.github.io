@@ -1,0 +1,400 @@
+[
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "GPH-GU 2188 Introduction to Python Programming (January 2027)"
+  },
+  {
+    "objectID": "syllabus.html#course-description",
+    "href": "syllabus.html#course-description",
+    "title": "Syllabus",
+    "section": "Course Description",
+    "text": "Course Description\nPython is a leading programming language in data science and machine learning, which are becoming increasingly important for data analysis in public health and medicine. This course covers essential topics such as Python objects, data preprocessing, data visualization, writing functions and iteration for statistical simulation, and object-oriented programming. Students will learn how to program in Python effectively and efficiently for data analysis using popular Python packages, including pandas, matplotlib, statsmodels, and scikit-learn. By the end of the course, students will be able to use Python comfortably for data preprocessing, analysis, and presentation in fields like public health and medicine."
+  },
+  {
+    "objectID": "syllabus.html#course-overview",
+    "href": "syllabus.html#course-overview",
+    "title": "Syllabus",
+    "section": "Course Overview",
+    "text": "Course Overview\nThis is a hands-on first course in Python for students in public health. No programming experience is needed. Each session alternates short live demonstrations with exercises that you complete in the same notebook, often with a partner in a Zoom breakout room, so you write code in every class.\nFor the first four sessions you work in Google Colab, a free notebook that runs in your browser, so there is nothing to install before the course begins. In session 5 we set up Python on your own computer, which prepares you for later courses such as GPH-GU 2338 Machine Learning in Public Health. Examples use public health data, mainly the National Health and Nutrition Examination Survey (NHANES).\nAI assistants are part of how people program today, and this course teaches you to use them well: how to ask for help, how to check what you are given, and how to fix it when it is wrong. A short live check without AI in the last session confirms that you can read and write basic Python on your own."
+  },
+  {
+    "objectID": "syllabus.html#course-format",
+    "href": "syllabus.html#course-format",
+    "title": "Syllabus",
+    "section": "Course Format",
+    "text": "Course Format\nThis is a 1-credit course offered online and synchronously. It meets live on Zoom for six sessions of two hours each, on January 6, 7, 11, 12, 13, and 14, 2027."
+  },
+  {
+    "objectID": "syllabus.html#course-learning-objectives-competencies",
+    "href": "syllabus.html#course-learning-objectives-competencies",
+    "title": "Syllabus",
+    "section": "Course Learning Objectives & Competencies",
+    "text": "Course Learning Objectives & Competencies\n\n\n\n\n\n\n\n\nLearning Objective\nCompetency\nCourse Component\n\n\n\n\n1. Learn Python syntax and write Python code for basic statistical programming\n• Use statistical software proficiently for data management, manipulation, storage, resource sharing, and analysis. (BC-3)\nSessions 1-6In-class exercises 1-6HW 1-4Live checkMini-project\n\n\n2. Apply Python for data preprocessing\n• Use statistical software proficiently for data management, manipulation, storage, resource sharing, and analysis. (BC-3)\nSessions 2-3HW 2-3Mini-project\n\n\n3. Apply Python for data visualization\n• Use statistical software proficiently for data management, manipulation, storage, resource sharing, and analysis. (BC-3)• Communicate (oral and written) study results clearly and accurately in written reports and with effective data visualization methods. (BC-4)\nSession 3HW 3Mini-project\n\n\n4. Apply Python for statistical simulation and introductory modeling with statsmodels and scikit-learn\n• Use statistical software proficiently for data management, manipulation, storage, resource sharing, and analysis. (BC-3)• Communicate (oral and written) study results clearly and accurately in written reports and with effective data visualization methods. (BC-4)\nSessions 4-6HW 3-4Mini-project\n\n\n5. Apply Python for object-oriented programming\n• Use statistical software proficiently for data management, manipulation, storage, resource sharing, and analysis. (BC-3)\nSession 6HW 4\n\n\n\nNote: BC = Biostatistics Concentration Competency."
+  },
+  {
+    "objectID": "syllabus.html#course-requirements-expectations",
+    "href": "syllabus.html#course-requirements-expectations",
+    "title": "Syllabus",
+    "section": "Course Requirements & Expectations",
+    "text": "Course Requirements & Expectations\nAttendance and participation. The course is short and each session builds on the one before, so attendance at all six live sessions is expected. Please join on time with your camera on when you can, and be ready to share your screen in breakout rooms. Each session has in-class exercises that you submit the same day.\nMissed sessions. If you must miss a session, email the instructor before class. Session recordings are not shared. To catch up, use the worked lesson for that session, which opens on the course website after class. You may still submit that day’s exercises by the usual deadline, and your lowest in-class exercise score is dropped.\nComputer and accounts. You need a laptop or desktop with a current web browser, a reliable internet connection, and your NYU Google account (for Google Colab). No other account is needed. Setup steps are on the Getting Started page of the course website. Laptops can be borrowed from NYU Libraries.\nSoftware. Sessions 1 to 4 use Google Colab in the browser. In session 5 you will install Python, a code editor (Positron or Visual Studio Code), and Quarto on your own computer. All of it is free.\nReadings. Skim the assigned chapters before each session. Both textbooks are free online.\nLate work. Because sessions are one day apart, deadlines are firm. Homework submitted late loses 20 percentage points per day (each 24-hour period after the deadline) for up to two days and is not accepted after that without an extension approved before the deadline. In-class exercises and the mini-project cannot be submitted late.\nRegrades. Submit regrade requests in writing within 3 days after a grade is posted, explaining the issue.\nSyllabus subject to change. Every effort will be made to follow this syllabus. If circumstances require changes, they will be announced on Brightspace in a timely manner."
+  },
+  {
+    "objectID": "syllabus.html#assignments",
+    "href": "syllabus.html#assignments",
+    "title": "Syllabus",
+    "section": "Assignments",
+    "text": "Assignments\nIn-class exercises (6, 15%). Each session includes short exercises in the session notebook. Submit your notebook by 11:59 PM ET on the day of class. Graded on good-faith completion; the lowest of the six scores is dropped.\nHomework (4, 40%). Four short assignments (about 60 to 90 minutes each, 10% each) that practice the material on public health data. You may discuss homework with classmates and use AI assistants, but you submit your own work, you must be able to explain every line, and each homework ends with a short AI-use statement. Due at 11:59 PM ET: HW 1 on Friday, January 8; HW 2 on Monday, January 11; HW 3 on Wednesday, January 13; HW 4 on Friday, January 15.\nLive check (10%). A 15-minute individual coding check at the start of session 6 (Thursday, January 14) on the material of sessions 1 to 4. No AI assistants, no collaboration; your own notes and the course notebooks are allowed.\nMini-project (35%). An individual analysis of a public health dataset chosen from a short list (or your own, with approval): a cleaned table, two figures, one model, a short written interpretation, and an AI-use appendix. You share one figure in a two-minute talk in session 6. The notebook is due Tuesday, January 19, at 11:59 PM ET."
+  },
+  {
+    "objectID": "syllabus.html#grading-components",
+    "href": "syllabus.html#grading-components",
+    "title": "Syllabus",
+    "section": "Grading Components",
+    "text": "Grading Components\n\n\n\nComponent\nWeight\n\n\n\n\nIn-class exercises (best 5 of 6)\n15%\n\n\nHomework assignments (4)\n40%\n\n\nLive check (session 6, no AI)\n10%\n\n\nMini-project\n35%\n\n\nTotal\n100%\n\n\n\n\nGrading Scale (Graduate Courses)\n\nA: 94–100 · A-: 90–93\nB+: 87–89 · B: 83–86 · B-: 80–82\nC+: 77–79 · C: 73–76 · C-: 70–72\nF: Below 70"
+  },
+  {
+    "objectID": "syllabus.html#course-outline",
+    "href": "syllabus.html#course-outline",
+    "title": "Syllabus",
+    "section": "Course Outline",
+    "text": "Course Outline\n\n\n\n\n\n\n\n\n\nDate\nTopics\nReadings\nDue\n\n\n\n\nWed Jan 6\nSession 1. First steps in Python: Google Colab and notebooks; values, variables, and types; strings, lists, and dictionaries; calling functions and methods; reading error messages\nTurrell et al., “Introduction”; McKinney Ch. 2-3\nIn-class exercise 1\n\n\nThu Jan 7\nSession 2. Data frames with pandas: reading data; selecting and filtering; creating variables; sorting; summaries; missing values\nMcKinney Ch. 5-7\nIn-class exercise 2\n\n\nFri Jan 8\nNo class\n\nHW 1\n\n\nMon Jan 11\nSession 3. Summarizing, combining, and visualizing data: grouped summaries, merging, reshaping; plots with matplotlib and seaborn\nMcKinney Ch. 8-10; Turrell et al., “Visualise”\nIn-class exercise 3; HW 2\n\n\nTue Jan 12\nSession 4. Functions, loops, and simulation: conditionals, loops, writing functions; random numbers; simulation and the bootstrap\nTurrell et al., “Programme”; McKinney Ch. 4\nIn-class exercise 4\n\n\nWed Jan 13\nSession 5. Regression with statsmodels: linear and logistic regression, reading output, predictions. Setting up Python on your own computer\nMcKinney Ch. 12\nIn-class exercise 5; HW 3\n\n\nThu Jan 14\nSession 6. Live check (no AI). Prediction with scikit-learn: training and test data, fit and predict. Objects, attributes, methods, and classes. Mini-project lightning talks\nMcKinney Ch. 12; scikit-learn “Getting Started” guide\nIn-class exercise 6; Live check (in class)\n\n\nFri Jan 15\nNo class\n\nHW 4\n\n\nTue Jan 19\nNo class\n\nMini-project\n\n\n\nAll sessions meet 10:00 AM to 12:00 PM ET on Zoom. Everything is due at 11:59 PM ET on the date listed. All due dates fall on weekdays."
+  },
+  {
+    "objectID": "syllabus.html#policies",
+    "href": "syllabus.html#policies",
+    "title": "Syllabus",
+    "section": "Policies",
+    "text": "Policies\n\nTechnology & Generative AI\nThis course meets on Zoom. Please keep your microphone muted when you are not speaking, close unrelated applications during class, and have the session notebook open before class starts.\nGenerative AI follows three zones. Zone 1, homework and the mini-project: AI assistants are permitted with disclosure; you describe how you used them in an AI-use statement or appendix, and you are responsible for understanding and verifying everything you submit. Zone 2, the live check: no AI assistants. Zone 3, in-class exercises: try it yourself and with your partner first, then consult an AI assistant. Details are on the AI Policy page of the course website.\n\n\nAcademic Integrity & Institutional Statements\nAll students are expected to follow the standards of excellence and integrity set forth by New York University and the NYU School of Global Public Health. The full GPH Community Statement, Statement of Academic Integrity (including plagiarism and disciplinary sanctions), and the Moses Center statement for students with disabilities appear in the official syllabus on Brightspace."
+  },
+  {
+    "objectID": "syllabus.html#reading-list",
+    "href": "syllabus.html#reading-list",
+    "title": "Syllabus",
+    "section": "Reading List",
+    "text": "Reading List\n\nTurrell, A., Monticone, P., Akyol, Z., Avery, K., Holman, J., & Huang, Y. (2026). Python for Data Science. Free at https://aeturrell.github.io/python4DS\nMcKinney, W. (2022). Python for Data Analysis, 3rd ed. O’Reilly. Free at https://wesmckinney.com/book\nscikit-learn developers. Getting Started. Free at https://scikit-learn.org/stable/getting_started.html"
+  },
+  {
+    "objectID": "sessions/session-05.html",
+    "href": "sessions/session-05.html",
+    "title": "Session 5: Regression with statsmodels; working on your own computer",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Tuesday, Jan 12 at 6:00 PM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 5: Regression with statsmodels; working on your own computer"
+    ]
+  },
+  {
+    "objectID": "sessions/session-05.html#before-class",
+    "href": "sessions/session-05.html#before-class",
+    "title": "Session 5: Regression with statsmodels; working on your own computer",
+    "section": "Before class",
+    "text": "Before class\n\nRead: McKinney Ch. 12",
+    "crumbs": [
+      "Sessions",
+      "Session 5: Regression with statsmodels; working on your own computer"
+    ]
+  },
+  {
+    "objectID": "sessions/session-03.html",
+    "href": "sessions/session-03.html",
+    "title": "Session 3: Summarizing, combining, and visualizing data",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Friday, Jan 8 at 6:00 PM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 3: Summarizing, combining, and visualizing data"
+    ]
+  },
+  {
+    "objectID": "sessions/session-03.html#before-class",
+    "href": "sessions/session-03.html#before-class",
+    "title": "Session 3: Summarizing, combining, and visualizing data",
+    "section": "Before class",
+    "text": "Before class\n\nRead: McKinney Ch. 8 to 10; Turrell et al., “Visualise”",
+    "crumbs": [
+      "Sessions",
+      "Session 3: Summarizing, combining, and visualizing data"
+    ]
+  },
+  {
+    "objectID": "sessions/session-01.html",
+    "href": "sessions/session-01.html",
+    "title": "Session 1: First steps in Python",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Monday, Jan 4 at 8:00 AM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 1: First steps in Python"
+    ]
+  },
+  {
+    "objectID": "sessions/session-01.html#before-class",
+    "href": "sessions/session-01.html#before-class",
+    "title": "Session 1: First steps in Python",
+    "section": "Before class",
+    "text": "Before class\n\nRead: Turrell et al., “Introduction”; McKinney Ch. 2 and 3",
+    "crumbs": [
+      "Sessions",
+      "Session 1: First steps in Python"
+    ]
+  },
+  {
+    "objectID": "project.html",
+    "href": "project.html",
+    "title": "Mini-project",
+    "section": "",
+    "text": "The mini-project is your own short analysis of a health dataset, from a question to an answer. It uses every skill from the course once: loading and cleaning data, drawing figures, fitting a model, and explaining what you found. It is individual work.\nPlan for about four to six hours in total. A focused, correct, clearly explained analysis earns full marks. Length and advanced methods earn nothing extra."
+  },
+  {
+    "objectID": "project.html#timeline",
+    "href": "project.html#timeline",
+    "title": "Mini-project",
+    "section": "Timeline",
+    "text": "Timeline\n\n\n\n\n\n\n\nWhen\nWhat\n\n\n\n\nBy Tuesday, January 12\nChoose a dataset from the list below. If you want to use your own, email the instructor by this date.\n\n\nThursday, January 14, in class\nDescribe your plan in two minutes: your dataset, your question, one figure you intend to make, and one model you intend to fit. This is not graded. Its purpose is feedback.\n\n\nTuesday, January 19, 11:59 PM ET\nSubmit on Brightspace. Late projects are not accepted."
+  },
+  {
+    "objectID": "project.html#what-to-submit",
+    "href": "project.html#what-to-submit",
+    "title": "Mini-project",
+    "section": "What to submit",
+    "text": "What to submit\nOne notebook (.ipynb), or a Quarto document (.qmd) together with its rendered .html if you work on your own computer. It must run from top to bottom without errors, and it must contain these seven sections, in this order.\n\nQuestion. One or two sentences: what do you want to learn from the data, and why does it matter for health?\nData. Where the data come from, what one row represents, how many rows and columns there are, and which variables you use.\nCleaning. At least two cleaning or preparation steps, such as handling missing values, removing impossible values, creating a new variable, or grouping a numeric variable into categories. For each step, say what you did and why.\nFigures. Two figures of different kinds that help answer your question. Each needs clear axis labels and one or two sentences saying what it shows.\nModel. One model, chosen to fit your question: a linear regression, a logistic regression, or a prediction model evaluated on held-back test data. Show the key output.\nWhat I found. A paragraph of 150 to 250 words: the answer to your question, with numbers from your output, and at least two limitations of the analysis. Do not claim cause and effect from survey data.\nAI-use appendix. Which AI tools you used, for what, one thing an assistant got wrong or that you changed, and how you checked the code you kept. “I did not use AI” is a complete appendix."
+  },
+  {
+    "objectID": "project.html#datasets",
+    "href": "project.html#datasets",
+    "title": "Mini-project",
+    "section": "Datasets",
+    "text": "Datasets\nChoose one. The first two are the course datasets; if you choose one of them, your question must be different from the ones we answered in class and in the homework.\n\n\n\n\n\n\n\n\nDataset\nOne row is\nIdeas for a question\n\n\n\n\nNHANES adults (course data)\nOne US adult\nWho sleeps less than seven hours? What goes with high cholesterol?\n\n\nCounty health (course data)\nOne US county\nWhich county characteristics go with broadband access, or with unemployment?\n\n\nGapminder\nOne country in one year, 1952 to 2007\nHow has life expectancy changed by continent? How is it related to income per person?\n\n\nDiabetes progression (built into scikit-learn)\nOne patient with diabetes\nWhich baseline measurements predict disease progression one year later?\n\n\nBreast cancer diagnosis (built into scikit-learn)\nOne tumor sample\nHow well do a few measurements separate malignant from benign tumors?\n\n\nYour own\n\nEmail the instructor by January 12 with a link and one sentence about your question. It must be public and contain no personal identifying information.\n\n\n\nThe cell below shows how to load each one. Replace the course web addresses with the ones in your session notebooks.\nimport pandas as pd\n\n# Course data: copy the pd.read_csv(...) line from any session notebook.\n\n# Gapminder\ngapminder = pd.read_csv(\n    \"https://raw.githubusercontent.com/jennybc/gapminder/main/inst/extdata/gapminder.tsv\",\n    sep=\"\\t\",\n)\n\n# Diabetes progression (the outcome column is \"target\")\nfrom sklearn.datasets import load_diabetes\ndiabetes = load_diabetes(as_frame=True, scaled=False).frame\n\n# Breast cancer diagnosis (the outcome column is \"target\": 0 malignant, 1 benign)\nfrom sklearn.datasets import load_breast_cancer\ncancer = load_breast_cancer(as_frame=True).frame\nThis cell is shown for copying and is not run on this page."
+  },
+  {
+    "objectID": "project.html#how-it-is-graded",
+    "href": "project.html#how-it-is-graded",
+    "title": "Mini-project",
+    "section": "How it is graded",
+    "text": "How it is graded\n\n\n\n\n\n\n\n\nPart\nPoints\nFull marks when\n\n\n\n\nQuestion and data\n4\nThe question is specific and answerable with the data; the data description is accurate.\n\n\nCleaning\n6\nTwo or more appropriate steps, each explained; missing values are handled knowingly.\n\n\nFigures\n8\nTwo different, suitable, clearly labeled figures, each with a correct description.\n\n\nModel\n7\nThe model suits the question, is fitted correctly, and its key output is shown.\n\n\nWhat I found\n6\nThe conclusion follows from the output, uses numbers, avoids causal claims, and names two real limitations.\n\n\nRuns and reads well\n2\nThe notebook runs top to bottom; sections are in order; no leftover scratch cells.\n\n\nAI-use appendix\n2\nPresent and specific.\n\n\nTotal\n35"
+  },
+  {
+    "objectID": "project.html#rules",
+    "href": "project.html#rules",
+    "title": "Mini-project",
+    "section": "Rules",
+    "text": "Rules\n\nAI assistants are allowed, as on homework. You are responsible for every line you submit, and you must be able to explain it if asked. See the AI Policy.\nIndividual work. You may discuss ideas with classmates, but the question, code, and writing are your own.\nUse what the course taught. A method from outside the course is welcome only if you explain it in your own words."
+  },
+  {
+    "objectID": "project.html#a-good-way-to-start",
+    "href": "project.html#a-good-way-to-start",
+    "title": "Mini-project",
+    "section": "A good way to start",
+    "text": "A good way to start\n\nLoad the data and look at it: shape, head(), info(), describe(), and missing values.\nWrite your question down before you make any figure.\nMake the two figures.\nFit the model last. Then write the paragraph, with the output in front of you."
+  },
+  {
+    "objectID": "handouts/local-setup.html",
+    "href": "handouts/local-setup.html",
+    "title": "Python on your own computer",
+    "section": "",
+    "text": "For sessions 1 to 4 you used Google Colab, which runs on Google’s computers. This handout sets up Python on your computer, so that you can work without Colab and are ready for GPH-GU 2338 Machine Learning in the spring. We do these steps together in the last part of session 5. Allow about 30 minutes and 2 GB of free disk space.\nYou install two free programs:"
+  },
+  {
+    "objectID": "handouts/local-setup.html#step-1-install-python",
+    "href": "handouts/local-setup.html#step-1-install-python",
+    "title": "Python on your own computer",
+    "section": "Step 1: install Python",
+    "text": "Step 1: install Python\n\nGo to https://www.python.org/downloads/ and click the yellow Download Python button. It offers the right file for your computer.\nOpen the downloaded file and follow the installer.\n\n\nMacWindows\n\n\n\nClick through the installer with the default choices.\nWhen it finishes, a Finder window opens showing a folder named Python 3.x. Double-click Install Certificates.command in that folder and wait for the window to say the process is completed. Without this step, Python cannot read data from web addresses.\nIf the Finder window did not open, look in your Applications folder for the Python 3.x folder.\n\n\n\n\nOn the first screen of the installer, tick the box Add python.exe to PATH at the bottom. Then click Install Now.\nIf Windows later reports a missing file whose name starts with VCRUNTIME or MSVCP, install the latest Microsoft Visual C++ Redistributable from Microsoft’s website and restart."
+  },
+  {
+    "objectID": "handouts/local-setup.html#step-2-install-positron",
+    "href": "handouts/local-setup.html#step-2-install-positron",
+    "title": "Python on your own computer",
+    "section": "Step 2: install Positron",
+    "text": "Step 2: install Positron\n\nGo to https://positron.posit.co/download.html.\nDownload the installer for your computer. On a Mac it works on macOS 11 or later. On Windows, most computers need the x64 installer.\nOpen the downloaded file and install with the default choices. On a Mac, drag Positron into the Applications folder.\nOpen Positron."
+  },
+  {
+    "objectID": "handouts/local-setup.html#step-3-make-a-course-folder-and-choose-python",
+    "href": "handouts/local-setup.html#step-3-make-a-course-folder-and-choose-python",
+    "title": "Python on your own computer",
+    "section": "Step 3: make a course folder and choose Python",
+    "text": "Step 3: make a course folder and choose Python\n\nIn Positron choose File &gt; Open Folder, create a new folder named gph2188 somewhere you will find it again (for example in Documents), and open it.\nLook at the top right corner of the Positron window. It shows which language session is running. Click it and choose the Python 3.x that you installed in step 1.\nA panel named Console shows a prompt. Click in it, type the line below, and press Enter. This is the same test as in session 1.\n\nprint(\"Hello from my own computer\")"
+  },
+  {
+    "objectID": "handouts/local-setup.html#step-4-install-the-libraries",
+    "href": "handouts/local-setup.html#step-4-install-the-libraries",
+    "title": "Python on your own computer",
+    "section": "Step 4: install the libraries",
+    "text": "Step 4: install the libraries\nColab came with pandas and the other libraries already installed. On your own computer you install them once.\n\nChoose Terminal &gt; New Terminal. A panel opens where you can type commands to the computer itself, not to Python.\nType the line for your computer and press Enter. It takes a few minutes and prints a lot of text.\n\n\nMacWindows\n\n\npython3 -m pip install pandas seaborn statsmodels scikit-learn jupyter\n\n\npy -m pip install pandas seaborn statsmodels scikit-learn jupyter\n\n\n\nIt is finished when the last lines begin with Successfully installed.\n\nRestart the Python session so that it sees the new libraries: click the session name at the top right again and choose to restart it, or simply close and reopen Positron."
+  },
+  {
+    "objectID": "handouts/local-setup.html#step-5-write-and-render-your-first-quarto-document",
+    "href": "handouts/local-setup.html#step-5-write-and-render-your-first-quarto-document",
+    "title": "Python on your own computer",
+    "section": "Step 5: write and render your first Quarto document",
+    "text": "Step 5: write and render your first Quarto document\nA Quarto document is a plain text file with the ending .qmd. It mixes text with code, like a notebook, and renders into a finished report.\n\nChoose File &gt; New File, pick Quarto Document, and save it in your course folder as hello.qmd.\nDelete whatever is in the file and type or paste exactly this:\n\n---\ntitle: \"Hello from my own computer\"\nformat: html\njupyter: python3\n---\n\nThis report was made on my own computer.\n\n```{python}\nimport pandas as pd\n\ncounties = pd.read_csv(\"https://gph-2188.github.io/data/county_health.csv\")\ncounties.shape\n```\n\nSave the file, then click Preview at the top of the editor. (If you do not see the button, press Ctrl+Shift+P, or Cmd+Shift+P on a Mac, type Quarto: Preview, and press Enter.)\n\nAfter a few seconds a web page appears with your title, your sentence, the code, and the number of rows and columns in the county data. When you see that page, your computer is ready.\nThe three lines between the --- marks at the top are the document’s settings. The part that starts with three backticks and {python} is a code chunk, the equivalent of a code cell in Colab."
+  },
+  {
+    "objectID": "handouts/local-setup.html#if-something-goes-wrong",
+    "href": "handouts/local-setup.html#if-something-goes-wrong",
+    "title": "Python on your own computer",
+    "section": "If something goes wrong",
+    "text": "If something goes wrong\n\n\n\n\n\n\n\nWhat you see\nWhat to do\n\n\n\n\npython3 or py “is not recognized” or “command not found” in the terminal\nPython is not installed, or on Windows the PATH box was not ticked. Run the Python installer again; on Windows choose Modify and tick the PATH option. Then close and reopen Positron.\n\n\nNo Python appears in the session list at the top right\nClose and reopen Positron after installing Python.\n\n\nModuleNotFoundError: No module named 'pandas'\nStep 4 did not finish, or the session was not restarted. Repeat step 4, then restart the session.\n\n\nCERTIFICATE_VERIFY_FAILED on a Mac when reading data\nRun Install Certificates.command from step 1.\n\n\nPreview says that Jupyter or a kernel cannot be found\nRepeat step 4 (it installs jupyter), then close and reopen Positron.\n\n\nAnything else\nTake a screenshot of the whole message and email it to the instructor, or stay after class."
+  },
+  {
+    "objectID": "handouts/local-setup.html#working-this-way-from-now-on",
+    "href": "handouts/local-setup.html#working-this-way-from-now-on",
+    "title": "Python on your own computer",
+    "section": "Working this way from now on",
+    "text": "Working this way from now on\n\nColab notebooks still work. You can open any .ipynb file from the course in Positron as well.\nOne folder per project. Keep the data, the .qmd file, and the rendered report together.\nHomework 4 and the mini-project may be done either in Colab or on your own computer."
+  },
+  {
+    "objectID": "ai-policy.html",
+    "href": "ai-policy.html",
+    "title": "AI Policy: The Three Zones",
+    "section": "",
+    "text": "This course treats AI assistants (ChatGPT, Claude, Gemini, GitHub Copilot, and similar) as normal tools of modern programming. You will learn to use them well and to check their work, while building enough Python of your own to tell when they are wrong."
+  },
+  {
+    "objectID": "ai-policy.html#why-this-policy",
+    "href": "ai-policy.html#why-this-policy",
+    "title": "AI Policy: The Three Zones",
+    "section": "Why this policy",
+    "text": "Why this policy\nWriting code is now fast. Knowing whether the code is correct is the skill that matters, and it is the one this course trains. AI assistants make mistakes that beginners find hard to see:\n\nCode that runs without an error but computes the wrong thing.\nFunctions or options that do not exist, written with complete confidence.\nSolutions far more complicated than the problem needs.\nConfident explanations of data the assistant has never seen.\n\nEvery session has a short AI corner where we practice one habit for catching these."
+  },
+  {
+    "objectID": "ai-policy.html#requirements",
+    "href": "ai-policy.html#requirements",
+    "title": "AI Policy: The Three Zones",
+    "section": "Requirements",
+    "text": "Requirements\n\nFree tools are enough. No paid subscription is required or expected.\nOwnership. “The AI wrote it” is never a defense for code that is wrong or that you cannot explain.\nPrivacy. Never paste private or identifiable health data into an AI assistant.\nIntegrity. Using AI during the live check, submitting work you cannot explain, or leaving out a required AI-use statement is an academic integrity violation."
+  },
+  {
+    "objectID": "getting-started.html",
+    "href": "getting-started.html",
+    "title": "Getting Started",
+    "section": "",
+    "text": "You do not need to install Python before the course. For the first four sessions we use Google Colab, which runs in your web browser."
+  },
+  {
+    "objectID": "getting-started.html#check-your-computer",
+    "href": "getting-started.html#check-your-computer",
+    "title": "Getting Started",
+    "section": "1. Check your computer",
+    "text": "1. Check your computer\n\nA laptop or desktop (not a tablet or phone) with Chrome, Firefox, Edge, or Safari, up to date.\nA reliable internet connection for Zoom.\nIf you can, a second screen, or Zoom and your browser side by side, so you can watch and type at once."
+  },
+  {
+    "objectID": "getting-started.html#open-google-colab-with-your-nyu-account",
+    "href": "getting-started.html#open-google-colab-with-your-nyu-account",
+    "title": "Getting Started",
+    "section": "2. Open Google Colab with your NYU account",
+    "text": "2. Open Google Colab with your NYU account\n\nGo to https://colab.research.google.com and sign in with your NYU email (netid@nyu.edu).\nChoose File &gt; New notebook in Drive.\nClick in the gray box (a code cell), type the line below, and press Shift+Enter.\n\nprint(\"Hello, GPH-GU 2188!\")\nIf the sentence appears under the cell, Python is working. That is all the setup you need for session 1.\nTo hand in work, you download the notebook from Colab (File &gt; Download &gt; Download .ipynb) and upload it to Brightspace. You do not need any other account.\nIf Colab ever says “Too many sessions” when you open a notebook, another notebook (often the one from class) is still running. Choose Manage sessions, end the old one, and close the dialog. Your saved work is not lost."
+  },
+  {
+    "objectID": "getting-started.html#answer-the-background-questions",
+    "href": "getting-started.html#answer-the-background-questions",
+    "title": "Getting Started",
+    "section": "3. Answer the background questions",
+    "text": "3. Answer the background questions\nThe welcome email asks five short questions. Reply to it with your answers by Monday, January 4. They tell me what you already know so I can pace the first sessions."
+  },
+  {
+    "objectID": "getting-started.html#if-something-does-not-work",
+    "href": "getting-started.html#if-something-does-not-work",
+    "title": "Getting Started",
+    "section": "If something does not work",
+    "text": "If something does not work\nEmail yf31@nyu.edu with a screenshot, or join Zoom ten minutes early on January 6.\n\n\n\n\n\n\nNoteLater in the course\n\n\n\nIn session 5 we install Python and a code editor on your own computer, step by step, in class, following the Local setup handout. You do not need to do that now."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction to Python Programming",
+    "section": "",
+    "text": "Live on Zoom, 10:00 AM to 12:00 PM ET · January 6, 7, 11, 12, 13, and 14, 2027 · Zoom link on Brightspace"
+  },
+  {
+    "objectID": "index.html#how-the-course-works",
+    "href": "index.html#how-the-course-works",
+    "title": "Introduction to Python Programming",
+    "section": "How the course works",
+    "text": "How the course works\n\nYou write code in every class. Each session alternates short live demonstrations with exercises in the same notebook, often with a partner in a breakout room.\nNothing to install at first. Sessions 1 to 4 run in Google Colab, in your browser. In session 5 we set up Python on your own computer.\nAI is part of the course. You learn to ask an AI assistant for help, check what it gives you, and fix it when it is wrong. See the AI policy.\nReal data. Examples use public health data, mainly NHANES, the US National Health and Nutrition Examination Survey.\nA small project of your own. You finish with a short analysis of a health dataset you choose."
+  },
+  {
+    "objectID": "index.html#quick-links",
+    "href": "index.html#quick-links",
+    "title": "Introduction to Python Programming",
+    "section": "Quick links",
+    "text": "Quick links\n\n\n\nInstructor\nYang Feng (yf31@nyu.edu)\n\n\nBefore session 1\nGetting started: about 15 minutes\n\n\nSchedule\nSessions, notebooks, and due dates\n\n\nSyllabus\nCourse policies and grading\n\n\nAI policy\nThe three zones\n\n\nTextbooks (free)\nPython for Data Science · Python for Data Analysis, 3rd ed."
+  },
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "All sessions meet 10:00 AM to 12:00 PM ET on Zoom. Everything is due at 11:59 PM ET on the date listed, and every due date is a weekday. Each session’s notebook opens the evening before class. The worked lesson, with all the code and its output, appears on the session page after class ends.\n\n\n\n\n\n\n\n\nDate\nSession\nDue at 11:59 PM ET\n\n\n\n\nWed Jan 6\n1. First steps in Python\nIn-class exercise 1\n\n\nThu Jan 7\n2. Data frames with pandas\nIn-class exercise 2\n\n\nFri Jan 8\nNo class\nHW 1\n\n\nMon Jan 11\n3. Summarizing, combining, and visualizing data\nIn-class exercise 3 · HW 2\n\n\nTue Jan 12\n4. Functions, loops, and simulation\nIn-class exercise 4\n\n\nWed Jan 13\n5. Regression with statsmodels; your own computer\nIn-class exercise 5 · HW 3\n\n\nThu Jan 14\n6. Prediction with scikit-learn; objects and classes\nIn-class exercise 6 · Live check (in class, no AI)\n\n\nFri Jan 15\nNo class\nHW 4\n\n\nTue Jan 19\nNo class\nMini-project\n\n\n\nMonday, January 18 is Martin Luther King Jr. Day; nothing is due."
+  },
+  {
+    "objectID": "sessions/session-02.html",
+    "href": "sessions/session-02.html",
+    "title": "Session 2: Data frames with pandas",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Wednesday, Jan 6 at 6:00 PM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 2: Data frames with pandas"
+    ]
+  },
+  {
+    "objectID": "sessions/session-02.html#before-class",
+    "href": "sessions/session-02.html#before-class",
+    "title": "Session 2: Data frames with pandas",
+    "section": "Before class",
+    "text": "Before class\n\nRead: McKinney Ch. 5 to 7",
+    "crumbs": [
+      "Sessions",
+      "Session 2: Data frames with pandas"
+    ]
+  },
+  {
+    "objectID": "sessions/session-04.html",
+    "href": "sessions/session-04.html",
+    "title": "Session 4: Functions, loops, and simulation",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Monday, Jan 11 at 6:00 PM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 4: Functions, loops, and simulation"
+    ]
+  },
+  {
+    "objectID": "sessions/session-04.html#before-class",
+    "href": "sessions/session-04.html#before-class",
+    "title": "Session 4: Functions, loops, and simulation",
+    "section": "Before class",
+    "text": "Before class\n\nRead: Turrell et al., “Programme”; McKinney Ch. 4",
+    "crumbs": [
+      "Sessions",
+      "Session 4: Functions, loops, and simulation"
+    ]
+  },
+  {
+    "objectID": "sessions/session-06.html",
+    "href": "sessions/session-06.html",
+    "title": "Session 6: Prediction with scikit-learn; objects and classes",
+    "section": "",
+    "text": "Note🔒 Not yet released\n\n\n\nThe notebook and materials for this session unlock on Wednesday, Jan 13 at 6:00 PM ET.",
+    "crumbs": [
+      "Sessions",
+      "Session 6: Prediction with scikit-learn; objects and classes"
+    ]
+  },
+  {
+    "objectID": "sessions/session-06.html#before-class",
+    "href": "sessions/session-06.html#before-class",
+    "title": "Session 6: Prediction with scikit-learn; objects and classes",
+    "section": "Before class",
+    "text": "Before class\n\nRead: McKinney Ch. 12; scikit-learn “Getting Started” guide",
+    "crumbs": [
+      "Sessions",
+      "Session 6: Prediction with scikit-learn; objects and classes"
+    ]
+  }
+]
